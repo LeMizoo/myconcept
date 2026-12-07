@@ -1,0 +1,6 @@
+{
+    "powerquery.client.additionalSymbolsDirectories": [
+        "d:/rapex/Concept/.vscode/excel-pq-symbols"
+    ],
+    "python.terminal.useEnvFile": true
+}

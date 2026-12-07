@@ -1,0 +1,46 @@
+.L_Left{
+    background-color: whitesmoke;
+    flex: 2;
+    align-content: center;
+}
+.L_Left a {
+    color: hsl(59deg 98% 49%);
+}
+.L_Right p {
+    width: 75%;
+    margin: auto;
+}
+.L_Right .MuiButton-contained {
+    margin: auto;
+    margin-top: 2vh;
+    width: fit-content;
+}
+.Container{
+    padding: 32px;
+    border-radius: 1em;
+}
+.L_Left .MuiBox-root{
+    background-color: white;
+    padding: 1em;
+    border-radius: 1em;
+}
+.L_Right{
+    flex: 1;
+    text-align: center;
+    background-color: hsl(223deg 49% 45%);
+    align-content: center;
+    color: whitesmoke;
+}
+.signIn{
+    place-content: center;
+}
+.signIn h1{
+    color: hsl(59deg 98% 49%);
+}
+.login .MuiButton-contained{
+    background-color: hsl(206deg 80% 70%) ;
+    color: whitesmoke;
+}
+.logoConceptLogin{
+    max-width: 22.5vw;
+}
